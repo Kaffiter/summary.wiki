@@ -2,7 +2,7 @@
 
 ### [Data structures x Algorithms](https://github.com/Kaffiter/summary/wiki/Data-structures-x-Algorithms)
 
-### [Databas x Cache x Middleware](https://github.com/Kaffiter/summary/wiki/Databas-x-Cache-x-Middleware)
+### [Database x Cache x Middleware](https://github.com/Kaffiter/summary/wiki/Database-x-Cache-x-Middleware)
 
 ### [Network base](https://github.com/Kaffiter/summary/wiki/Network-base)
 
