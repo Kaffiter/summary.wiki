@@ -1,13 +1,13 @@
 ### [Computer base](https://github.com/Kaffiter/summary/wiki/Computer-base)
 
-### Data structures x Algorithms
+### [Data structures x Algorithms](https://github.com/Kaffiter/summary/wiki/Data-structures-x-Algorithms)
 
-### Databas x Cache x Middleware 
+### [Databas x Cache x Middleware](https://github.com/Kaffiter/summary/wiki/Databas-x-Cache-x-Middleware)
 
-### Network base
+### [Network base](https://github.com/Kaffiter/summary/wiki/Network-base)
 
-### Java x Jvm
+### [Java x Jvm](https://github.com/Kaffiter/summary/wiki/Java-x-Jvm)
 
-### High concurrency x Distributed system
+### [High concurrency x Distributed system](https://github.com/Kaffiter/summary/wiki/High-concurrency-x-Distributed-system)
 
-### Error paradise
+### [Error paradise](https://github.com/Kaffiter/summary/wiki/Error-paradise)
