@@ -1,19 +1,23 @@
-> Database types
->> SQL
->>> Relational
->>>> `Mysql` `Oracle` `SqlServer`
+### Database types
+> SQL
+>> Relational
+>>> `Mysql` `Oracle` `SqlServer`
 >
->>> Analytical
->>>> `Oracle` `SqlServer`
+>> Analytical
+>>> `Oracle` `SqlServer`
 >
->> NOSQL
->>> Key-Value
->>>> `Redis`
+> NOSQL
+>> Key-Value
+>>> `Redis`
 >
->>> Column Family
+>> Column Family
 >
->>> Graph
+>> Graph
 >
->>> Document
->>>> `MongoDB`
+>> Document
+>>> `MongoDB`
 >
+
+### Redis
+
+
