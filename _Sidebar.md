@@ -1,4 +1,4 @@
-### Computer base
+### [Computer base](https://github.com/Kaffiter/summary/wiki/Computer-base)
 
 ### Data structures x Algorithms
 
